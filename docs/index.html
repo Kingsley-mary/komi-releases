@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>komi — Android Manga, Manhwa &amp; Comics Reader</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Questrial&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg0: #141413; --bg1: #1D1D1B; --bg2: #272724; --border: #33332F;
+      --fg: #F5F2EA; --muted: #A9A597; --accent: #FF00FF; --on-accent: #141413;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg0); color: var(--fg); font-family: 'Questrial', system-ui, sans-serif;
+      min-height: 100vh; display: grid; place-items: center; padding: 24px;
+    }
+    .card {
+      max-width: 460px; width: 100%; background: var(--bg1); border: 2px solid var(--border);
+      border-radius: 24px; padding: 32px 26px; text-align: center;
+    }
+    h1 { font-size: 2.6rem; letter-spacing: 0.04em; margin-bottom: 8px; }
+    h1 span { color: var(--accent); }
+    p { color: var(--muted); line-height: 1.5; margin-bottom: 20px; }
+    .btn {
+      display: inline-block; width: 100%; padding: 15px 20px; border-radius: 14px;
+      background: var(--accent); color: var(--on-accent); text-decoration: none;
+      font-weight: 700; font-size: 1.05rem; letter-spacing: 0.03em;
+    }
+    .meta { margin-top: 14px; font-size: 0.85rem; color: var(--muted); }
+    .meta a { color: var(--fg); }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>komi<span>.</span></h1>
+    <p>Calm, cover-led native Android manga, manhwa &amp; comics reader with Mihon / Keiyoushi extension compatibility.</p>
+    <a class="btn" id="dl" href="https://github.com/Kingsley-mary/komi-releases/releases/latest">Download Latest APK</a>
+    <div class="meta" id="meta">Loading latest release from GitHub...</div>
+  </main>
+  <script>
+    fetch('https://api.github.com/repos/Kingsley-mary/komi-releases/releases/latest')
+      .then(r => r.json())
+      .then(rel => {
+        const apk = (rel.assets || []).find(a => a.name.endsWith('.apk'));
+        if (apk) {
+          document.getElementById('dl').href = apk.browser_download_url;
+          document.getElementById('dl').textContent = 'Download ' + apk.name;
+          document.getElementById('meta').innerHTML =
+            'Version ' + rel.tag_name + ' · <a href="' + rel.html_url + '">Release Notes</a>';
+        }
+      })
+      .catch(() => {
+        document.getElementById('meta').textContent = 'Visit GitHub Releases for the latest signed APK.';
+      });
+  </script>
+</body>
+</html>
