@@ -35,7 +35,7 @@ Grab the latest signed `.apk` from [**Releases → Latest**](https://github.com/
   <img src="./assets/screen-home.png" alt="Home" width="200"/>
   <img src="./assets/screen-library.png" alt="Library" width="200"/>
   <img src="./assets/screen-details.png" alt="Series Details" width="200"/>
-  <img src="./assets/screen-stats.png" alt="Reading Stats" width="200"/>
+  <img src="./assets/screen-reader.png" alt="Reader" width="200"/>
 </div>
 
 ## Certificate fingerprint
