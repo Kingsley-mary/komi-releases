@@ -17,10 +17,21 @@ Grab the latest signed `.apk` from [**Releases → Latest**](https://github.com/
 
 *Requires Android 8.0 or higher. Once installed, Komi checks for updates inside the app automatically.*
 
+## Getting Started
+
+Komi is an independent reader with no built-in sources. You can connect any **Mihon / Tachiyomi-compatible extension repository** in three ways:
+
+1. **One-tap from your browser:** Tap a compatible repository's *"Add to Mihon"* or *"Add to Tachiyomi"* button (`mihon://` / `tachiyomi://`) and choose **Komi** when Android asks.
+2. **Paste a repo URL:** Copy a repo link ending in `index.pb` or `index.min.json` (or copy yours from Mihon under **More → Settings → Browse → Extension repos**) and paste it in **Onboarding** or **More → Extensions → Repos**.
+3. **Import a backup:** Import a `.tachibk` backup from Mihon, Tachiyomi, SY, J2K, or Komikku to bring your library, progress, and repos over automatically — and optionally link your existing `Mihon/downloads` folder read-only (**0 MB copied**) under **More → Sync & backup**.
+
+You can also read offline `.cbz`, `.zip`, and `.pdf` files with no repos at all.
+
 ## Features
 
-- Compatible with Mihon / Keiyoushi extension repos — extensions install privately inside Komi without cluttering your phone's app list.
+- Compatible with Mihon / Tachiyomi extension repos (`index.pb` and `index.min.json`) — extensions install privately inside Komi without cluttering your phone's app list.
 - Import backups from Mihon, Tachiyomi, SY, J2K, Komikku, Yokái, Kotatsu, and Tachimanga, and export back to `.tachibk` or `.bk.zip` anytime.
+- Link your existing Mihon `downloads` folder in read-only mode (**0 MB copied**) to read offline chapters right away without duplicating storage.
 - Dedicated Spaces for Manga, Manhwa, and Comics (plus custom Spaces) with automatic reading direction.
 - Customizable reader with smooth vertical webtoon scrolling, smart auto-scroll, guided panel view, 2-page spreads, margin cropping, volume-key paging, and extra-dim.
 - Built-in offline speech bubble translation for Japanese, Korean, and Chinese raws.
