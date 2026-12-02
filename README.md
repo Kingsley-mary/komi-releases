@@ -19,13 +19,14 @@ Grab the latest signed `.apk` from [**Releases → Latest**](https://github.com/
 
 ## Getting Started
 
-Komi is an independent reader with no built-in sources. You can connect any **Mihon / Tachiyomi-compatible extension repository** in three ways:
+Komi has no built-in sources and doesn't provide or recommend any. It works with Mihon/Tachiyomi-compatible extension repositories that you add yourself:
 
-1. **One-tap from your browser:** Tap a compatible repository's *"Add to Mihon"* or *"Add to Tachiyomi"* button (`mihon://` / `tachiyomi://`) and choose **Komi** when Android asks.
-2. **Paste a repo URL:** Copy a repo link ending in `index.pb` or `index.min.json` (or copy yours from Mihon under **More → Settings → Browse → Extension repos**) and paste it in **Onboarding** or **More → Extensions → Repos**.
-3. **Import a backup:** Import a `.tachibk` backup from Mihon, Tachiyomi, SY, J2K, or Komikku to bring your library, progress, and repos over automatically — and optionally link your existing `Mihon/downloads` folder read-only (**0 MB copied**) under **More → Sync & backup**.
+- Tap a repo's **"Add to Mihon"** or **"Add to Tachiyomi"** link in your browser and choose **Komi**.
+- Paste a repo URL ending in `index.min.json` or `index.pb`.
+- Switching from Mihon? Import your backup (`.tachibk`) and Komi will add the repos saved in it (and you can link your existing `Mihon/downloads` folder read-only with **0 MB copied** under **More → Sync & backup**).
+- Or copy repo URLs from Mihon: **More → Settings → Browse → Extension repos**.
 
-You can also read offline `.cbz`, `.zip`, and `.pdf` files with no repos at all.
+*Only add repositories you trust. Extensions run code on your device, and you're responsible for what you add. Komi isn't affiliated with Mihon or Tachiyomi.*
 
 ## Features
 
@@ -59,4 +60,4 @@ Verify authentic Komi APKs using the official SHA-256 signing certificate:
 
 ## Disclaimer
 
-Komi does not host, bundle, or recommend any content sources or extension repositories. All content comes solely from third-party repositories added by the user or local files on the device. Komi is free for personal use — all rights reserved.
+Komi does not host, bundle, or recommend any content sources or extension repositories. All content comes solely from third-party repositories added by the user or local files on the device. Komi isn't affiliated with Mihon or Tachiyomi. Komi is free for personal use — all rights reserved.
