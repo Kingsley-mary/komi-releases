@@ -6,5 +6,13 @@
     "sha256": "1257799f725b723ad41d6e48553ba43fdf89e5650cecccef71de28849858bdb2",
     "changelog": "Baaaaa! Komi v1.2.0 is here:\n- Discover overhaul: curated Our Picks (strictly SFW), Genre shelves, and infinite-scrolling Explore More.\n- New frosted-glass What's New showcase after updating (replay anytime in Settings).\n- Beta Experiments channel: opt into early Beta builds under Settings -> Content & Updates.\n- Fixed missing manhwa thumbnails (Mihon parity), one-tap extension installs, smarter media merging, source-switch Library state, and smooth long-list drag reordering.\n- Cleaner cover badges (compact Bookmark icon + unmistakable Download arrow), persistent gesture hints, removed mascot ground line, and Komi's new sheep voice across the app!",
     "prerelease": false
+  },
+  "beta": {
+    "versionCode": 33,
+    "versionName": "1.2.1-beta.1",
+    "apkUrl": "https://github.com/Kingsley-mary/komi-releases/releases/download/v1.2.1-beta.1/komi-v1.2.1-beta.1.apk",
+    "sha256": "9fde759e5fa341b07b56de5495b0a61905f37e5bce072cba317d3a3549d304b1",
+    "changelog": "First Komi Beta Experiments release!\n\n- New Experiment: Liquid Glass UI (Settings -> Content & Updates -> Experiments)\n- Refracting AGSL liquid-glass bottom dock with spring-driven sliding magnifying lens and horizontal tab scrub\n- Interactive droplet switch toggles (tap, drag, or flick) with clear-lens refraction while moving\n- Refracting Reader HUD pills and floating glass toasts\n- Respects Reduce motion and falls back gracefully on Android 8-12",
+    "prerelease": true
   }
 }
