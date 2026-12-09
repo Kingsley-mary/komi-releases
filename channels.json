@@ -8,11 +8,11 @@
     "prerelease": false
   },
   "beta": {
-    "versionCode": 36,
-    "versionName": "1.2.1-beta.4",
-    "apkUrl": "https://github.com/Kingsley-mary/komi-releases/releases/download/v1.2.1-beta.4/komi-v1.2.1-beta.4.apk",
-    "sha256": "2d5583d442910e8357d089951740301177d328370354abe14edf9864781ca265",
-    "changelog": "Liquid Glass UI Beta 4 \u2014 True Per-Pixel OpenGL ES 3.0 (#version 300 es) Shaders on Android 8-12!\n\n- Replaced the stepped-band Android 12 fallback with SharedGlesGlassRenderer: a real headless EGL14 + OpenGL ES 3.0 shader engine mirroring bilalgursen/liquid-glass's single shared WebGL2 context\n- Runs the EXACT continuous per-pixel Glisse bezel refraction, 7-tap textureLod chromatic RGB dispersion, elliptical bevel height field, 3-band inner depth shading, Fresnel rim, and warm caustic on Android 12!\n- Instant 60fps GLES30 refraction in the Live Refraction Sandbox & Switch droplets, plus live scroll-reactive GLES30 refraction on Komi's slanted dock, Reader HUD pills, and Toasts (pauses at rest for zero idle drain)",
+    "versionCode": 37,
+    "versionName": "1.2.1-beta.5",
+    "apkUrl": "https://github.com/Kingsley-mary/komi-releases/releases/download/v1.2.1-beta.5/komi-v1.2.1-beta.5.apk",
+    "sha256": "1afcf29ccc4a5b3990835bcd974b99e1c700ced5585aee065a07ae040ff83261",
+    "changelog": "Liquid Glass UI Beta 5 \u2014 \"Play Around\" Component Lab, Live Optical Tuner & 10 New Kit Components!\n\n- Added a \"Play Around\" button right under Liquid Glass UI in Settings -> Content & Updates -> Experiments\n- Full-screen Liquid Glass Lab featuring the Live Refraction Sandbox wired to 4 real-time Optical Tuner sliders (Bezel Bend, RGB Dispersion, Lens Magnification, Glass Tint)\n- Built 10 native Compose Liquid Glass Kit components aligned to liquidglass.onemorethink.dev/llms-full.txt: Hero Slider (velocity squash & stretch), Segmented Tabs, Search Bar, Checkbox, Slide to Confirm, Shared Button Group, Flowing One-Word Badges, Clear Glass Card, Spring Accordion, and Apple-HIG Glass Alert Dialog\n- Added persistent R&D document (docs/LIQUID_GLASS_RD.md) tracking the complete 21-component catalog, dual AGSL/GLES3 architecture, and layout rules",
     "prerelease": true
   }
 }
