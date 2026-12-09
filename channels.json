@@ -8,11 +8,11 @@
     "prerelease": false
   },
   "beta": {
-    "versionCode": 38,
-    "versionName": "1.2.1-beta.6",
-    "apkUrl": "https://github.com/Kingsley-mary/komi-releases/releases/download/v1.2.1-beta.6/komi-v1.2.1-beta.6.apk",
-    "sha256": "83a7bb1566fd788d7ea203adf8685f45e58b14dd4f43148fae3e97d705e3a74e",
-    "changelog": "### Komi Beta \u2014 v1.2.1-beta.6 (Liquid Glass UI Ground-Up Rebuild)\n- **Zero-lag 60/120fps Slanted Dock on Android 12:** Replaced the 30fps \toImageBitmap() + glReadPixels() readback loop with zero-readback Haze GPU blur + 1-time LRU-cached #version 300 es Optical Chrome (",
+    "versionCode": 39,
+    "versionName": "1.2.1-beta.7",
+    "apkUrl": "https://github.com/Kingsley-mary/komi-releases/releases/download/v1.2.1-beta.7/komi-v1.2.1-beta.7.apk",
+    "sha256": "7eda5a4f9648e2045bd71e493120a502b07040bd370c9d44f4aef663f0c61e32",
+    "changelog": "### Komi Beta \u2014 v1.2.1-beta.7 (Real Refraction & Sandbox Fixes)\n- **Restored Real Glisse Bezel Refraction + 7-Tap RGB Dispersion on the Dock (Android 12):** Replaced beta.6's plain Haze blur with fast 0.36x sequential non-cancelling #version 300 es \renderRefractedSurface \u2014 defers tab-switch settle by 85ms so frame 0 never drops, updates smoothly ONLY during active scroll (LocalKomiBackdropScrolling), and holds 0.00ms/frame at rest.\n- **Fixed Dynamic Refraction Sandbox:** Fixed the Compose SideEffect snapshot bug by switching to snapshotFlow + fixed-parent-box touch tracking, so dragging the lens anywhere in X/Y and tuning optical sliders update live at 60fps.\n- **Persistent Velocity Stretch on Hero Liquid Sliders:** Tracks real drag velocity with an asymmetric hold envelope (0.14\u20130.30 stretch persists for as long as your finger is sliding, then snaps back with elastic gel wobble when you pause or release).\n- **Readable Flowing Glass Badges:** Rebuilt on an unbounded Canvas using exact Paint.measureText loop spacing + centered \u25aa separator dots (\u25aa BETA \u25aa, \u25aa NEW \u25aa, \u25aa LIVE \u25aa) so words never clip or garble.",
     "prerelease": true
   }
 }
