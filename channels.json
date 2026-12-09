@@ -8,11 +8,11 @@
     "prerelease": false
   },
   "beta": {
-    "versionCode": 37,
-    "versionName": "1.2.1-beta.5",
-    "apkUrl": "https://github.com/Kingsley-mary/komi-releases/releases/download/v1.2.1-beta.5/komi-v1.2.1-beta.5.apk",
-    "sha256": "1afcf29ccc4a5b3990835bcd974b99e1c700ced5585aee065a07ae040ff83261",
-    "changelog": "Liquid Glass UI Beta 5 \u2014 \"Play Around\" Component Lab, Live Optical Tuner & 10 New Kit Components!\n\n- Added a \"Play Around\" button right under Liquid Glass UI in Settings -> Content & Updates -> Experiments\n- Full-screen Liquid Glass Lab featuring the Live Refraction Sandbox wired to 4 real-time Optical Tuner sliders (Bezel Bend, RGB Dispersion, Lens Magnification, Glass Tint)\n- Built 10 native Compose Liquid Glass Kit components aligned to liquidglass.onemorethink.dev/llms-full.txt: Hero Slider (velocity squash & stretch), Segmented Tabs, Search Bar, Checkbox, Slide to Confirm, Shared Button Group, Flowing One-Word Badges, Clear Glass Card, Spring Accordion, and Apple-HIG Glass Alert Dialog\n- Added persistent R&D document (docs/LIQUID_GLASS_RD.md) tracking the complete 21-component catalog, dual AGSL/GLES3 architecture, and layout rules",
+    "versionCode": 38,
+    "versionName": "1.2.1-beta.6",
+    "apkUrl": "https://github.com/Kingsley-mary/komi-releases/releases/download/v1.2.1-beta.6/komi-v1.2.1-beta.6.apk",
+    "sha256": "83a7bb1566fd788d7ea203adf8685f45e58b14dd4f43148fae3e97d705e3a74e",
+    "changelog": "### Komi Beta \u2014 v1.2.1-beta.6 (Liquid Glass UI Ground-Up Rebuild)\n- **Zero-lag 60/120fps Slanted Dock on Android 12:** Replaced the 30fps \toImageBitmap() + glReadPixels() readback loop with zero-readback Haze GPU blur + 1-time LRU-cached #version 300 es Optical Chrome (",
     "prerelease": true
   }
 }
