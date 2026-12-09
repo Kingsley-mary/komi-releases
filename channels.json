@@ -8,11 +8,11 @@
     "prerelease": false
   },
   "beta": {
-    "versionCode": 35,
-    "versionName": "1.2.1-beta.3",
-    "apkUrl": "https://github.com/Kingsley-mary/komi-releases/releases/download/v1.2.1-beta.3/komi-v1.2.1-beta.3.apk",
-    "sha256": "00a39266a5bb0b3c6c1c5accd45cf05faa09e70c694ecdd72bde27386815db48",
-    "changelog": "Liquid Glass UI Beta 3 \u2014 Full Real-Time GPU Refraction on Android 12 (and Android 8-12)!\n\n- Replaced the old 14dp blur fallback on Android 8-12 with a zero-blur GPU multi-band refraction engine powered directly by HazeArea GraphicsLayers\n- Concentric outer bevel stretch, mid optical ramp, and center convex magnifying dome on Komi's slanted dock, Reader HUD pills, Toasts, and the Live Refraction Sandbox\n- Upgraded Android 12 KomiToggle droplets so pressing/sliding visibly magnifies and refracts the Soft Iris track inside the swollen glass droplet\n- Upgraded Android 12 KomiChip, KomiActionButton, and KomiPrimaryCta with full optical tinted glass (edge thinning, dome sheen, inner depth shadow, Fresnel rim, warm caustic, and touch pointer glow)",
+    "versionCode": 36,
+    "versionName": "1.2.1-beta.4",
+    "apkUrl": "https://github.com/Kingsley-mary/komi-releases/releases/download/v1.2.1-beta.4/komi-v1.2.1-beta.4.apk",
+    "sha256": "2d5583d442910e8357d089951740301177d328370354abe14edf9864781ca265",
+    "changelog": "Liquid Glass UI Beta 4 \u2014 True Per-Pixel OpenGL ES 3.0 (#version 300 es) Shaders on Android 8-12!\n\n- Replaced the stepped-band Android 12 fallback with SharedGlesGlassRenderer: a real headless EGL14 + OpenGL ES 3.0 shader engine mirroring bilalgursen/liquid-glass's single shared WebGL2 context\n- Runs the EXACT continuous per-pixel Glisse bezel refraction, 7-tap textureLod chromatic RGB dispersion, elliptical bevel height field, 3-band inner depth shading, Fresnel rim, and warm caustic on Android 12!\n- Instant 60fps GLES30 refraction in the Live Refraction Sandbox & Switch droplets, plus live scroll-reactive GLES30 refraction on Komi's slanted dock, Reader HUD pills, and Toasts (pauses at rest for zero idle drain)",
     "prerelease": true
   }
 }
