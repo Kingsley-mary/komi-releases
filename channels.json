@@ -1,0 +1,10 @@
+{
+  "stable": {
+    "versionCode": 32,
+    "versionName": "1.2.0",
+    "apkUrl": "https://github.com/Kingsley-mary/komi-releases/releases/download/v1.2.0/komi-v1.2.0.apk",
+    "sha256": "1257799f725b723ad41d6e48553ba43fdf89e5650cecccef71de28849858bdb2",
+    "changelog": "Baaaaa! Komi v1.2.0 is here:\n- Discover overhaul: curated Our Picks (strictly SFW), Genre shelves, and infinite-scrolling Explore More.\n- New frosted-glass What's New showcase after updating (replay anytime in Settings).\n- Beta Experiments channel: opt into early Beta builds under Settings -> Content & Updates.\n- Fixed missing manhwa thumbnails (Mihon parity), one-tap extension installs, smarter media merging, source-switch Library state, and smooth long-list drag reordering.\n- Cleaner cover badges (compact Bookmark icon + unmistakable Download arrow), persistent gesture hints, removed mascot ground line, and Komi's new sheep voice across the app!",
+    "prerelease": false
+  }
+}
