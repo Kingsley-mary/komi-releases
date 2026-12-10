@@ -1,10 +1,10 @@
 {
   "stable": {
-    "versionCode": 32,
-    "versionName": "1.2.0",
-    "apkUrl": "https://github.com/Kingsley-mary/komi-releases/releases/download/v1.2.0/komi-v1.2.0.apk",
-    "sha256": "1257799f725b723ad41d6e48553ba43fdf89e5650cecccef71de28849858bdb2",
-    "changelog": "Baaaaa! Komi v1.2.0 is here:\n- Discover overhaul: curated Our Picks (strictly SFW), Genre shelves, and infinite-scrolling Explore More.\n- New frosted-glass What's New showcase after updating (replay anytime in Settings).\n- Beta Experiments channel: opt into early Beta builds under Settings -> Content & Updates.\n- Fixed missing manhwa thumbnails (Mihon parity), one-tap extension installs, smarter media merging, source-switch Library state, and smooth long-list drag reordering.\n- Cleaner cover badges (compact Bookmark icon + unmistakable Download arrow), persistent gesture hints, removed mascot ground line, and Komi's new sheep voice across the app!",
+    "versionCode": 33,
+    "versionName": "1.3.0",
+    "apkUrl": "https://github.com/Kingsley-mary/komi-releases/releases/download/v1.3.0/komi-v1.3.0.apk",
+    "sha256": "1a0f578d54aee3746ed9e8c70578577dabf9d82c2cd4bcb047ddf88c2d42d488",
+    "changelog": "Baaaaa! Komi v1.3.0 is here with major upgrades across reading, discovery, tracking, and reliability:\n\n\u2022 Saved Moments Gallery: Long-press any page in the reader to save favorite panels to your in-app Moments gallery with full-screen lightbox & quick sharing.\n\u2022 Personalized \"For You\" Shelf: Discover now recommends SFW titles tailored to your favorite library genres (excluding titles already in your library).\n\u2022 Continue Reading Home-Screen Widget: Jump straight back into your latest chapter from your Android home screen.\n\u2022 Real AniList & MyAnimeList Tracking: Connect accounts with encrypted token storage, link series on Details, and auto-sync chapters as you read.\n\u2022 Built-in DNS-over-HTTPS (DoH) + Connection Test: Switch between Cloudflare, Google, Quad9, and AdGuard DNS in Settings and test live latency.\n\u2022 Reader & Download Upgrades: Per-reader brightness & color filters (Warm, Gray, Invert), earlier Webtoon next-chapter preloading, 1-tap Open in WebView, and a Download Storage Manager.\n\u2022 Bulletproof Backups & DB Safety: Exported Room schemas, downgrade rescue protection, and Auto-Backup telemetry.",
     "prerelease": false
   },
   "beta": {
