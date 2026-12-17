@@ -38,15 +38,40 @@ Komi has no built-in sources and doesn't provide or recommend any. It works with
 
 ## Features
 
-- **Unified Extensions & Stores Hub:** Compatible with Mihon / Tachiyomi extension stores (`index.pb` and `index.min.json`) — extensions install privately inside Komi without cluttering your phone's app list.
-- **Seamless Backups & Migration:** Import backups from Mihon, Tachiyomi, SY, J2K, Komikku, Yokái, Kotatsu, and Tachimanga, and export back to Mihon-compatible `.tachibk` or `.bk.zip` anytime, plus automatic Local Vault backups and WebDAV sync.
-- **Fast Offline Downloads:** Adaptive **Balanced / Fast / Turbo** downloader, collapsed per-title queue with batch controls, optional external `Komi/` downloads folder that survives uninstall, read-only **Mihon Downloads linking (0 MB copied)**, and local `.cbz`, `.zip`, and `.pdf` imports.
-- **Spaces & Smart Discovery:** Dedicated Spaces for Manga, Manhwa, and Comics (plus custom Spaces) with automatic reading direction, space-aware Discover feeds, **More Like This**, tappable **`#TAG`** genre pages, and end-of-chapter recommendations.
-- **Customizable Reader:** Seamless vertical webtoon scrolling and horizontal paged reading across chapters, smart auto-scroll, guided panel view, 2-page spreads, margin cropping, volume-key paging, cover-tinted scrollbar, and extra-dim.
-- **Built-in Offline Translation:** On-device speech bubble OCR & translation for Japanese, Korean, and Chinese raws.
-- **Library & Reading Lists:** Shareable `.komilist` reading lists, zero-scroll batch actions, persistent scroll & tab memory, library updates, and reading history.
-- **Optional Light Novels:** Opt-in support under **Settings → Reader** for LNReader stores, local `.epub` imports, Scroll & Paged reading, tappable highlights & notes, Text Replace Rules, and `.epub` export.
-- **Privacy & Personalization:** Global Incognito mode, per-source Private mode, Light & Dark themes, and Reading Stats with shareable Wrapped cards.
+### Reader & Visuals
+- **Seamless Cross-Chapter Reading:** Scroll or swipe continuously between chapters in Vertical Strip (Top-to-Bottom / Bottom-to-Top) or Horizontal Paged (Right-to-Left / Left-to-Right) modes.
+- **High-Resolution Webtoon Tiling:** Streams ultra-tall manhwa strips cleanly without blurriness or memory spikes.
+- **Smart Reading Tools:** Guided Panel-by-Panel view, automatic 2-page landscape spreads (with cover offset), white-border cropping, adjustable webtoon side margins, smart auto-scroll, tap zones, and hardware volume-key paging.
+- **Display & Comfort Controls:** Pure Black / Warm Ink / White neutral canvases, per-reader brightness slider, OLED Extra-Dim, color filters (**Warm**, **Grayscale**, **Invert**), and a scrubber tinted to each book cover's dominant color.
+- **Offline Speech Bubble Translation:** On-device OCR & translation for Japanese, Korean, and Chinese raws directly inside the reader.
+- **Saved Moments:** Long-press any page to clip, favorite, tag, export, or share favorite panels into your personal Moments gallery.
+
+### Discovery, Details & Library
+- **Spaces:** Dedicated **Manga**, **Manhwa**, **Comics**, and custom Spaces with automatic reading direction and space-aware Discover feeds.
+- **Unified Search & Smart Discovery:** Search across all enabled sources at once, explore **More Like This** right in Series Details, tap any genre tag for a dedicated **`#TAG`** explorer, and get **"Up Next for You"** suggestions when you finish the final chapter.
+- **Rich Series Details:** Cover-adaptive glow, Author / Artist / Publisher bylines, color-coded **Ongoing / Completed / Hiatus** badges, release-cadence estimates, chapter first-page cover previews, Quick Jump, and editorial cloth-bound covers for coverless books.
+- **Reading Lists & Batch Actions:** Organize series into Reading Lists (shareable as `.komilist`), act on multiple titles at once with a zero-scroll thumb bar (Batch Download, Update, Mark Read/Unread, Move, Merge, Export), and keep distinct comic runs/years separate without false merging.
+- **AniList & MyAnimeList Sync:** Link series to AniList or MyAnimeList and automatically track read chapters.
+- **Persistent Scroll & Tab Memory:** Backing out of Details or Reader restores your exact scroll position, filters, and active Reading List.
+
+### Extensions, Networking & Migration
+- **Unified Extensions & Stores Hub:** Compatible with Mihon / Tachiyomi extension stores (`index.pb` and `index.min.json`) — extensions install privately inside Komi without cluttering your phone's app drawer, complete with live source health indicators and per-extension settings.
+- **Mass Source Migration & Live Switching:** Migrate titles across extensions in bulk or switch an individual series' source mid-read while keeping all chapter progress and Reading Lists intact.
+- **Built-in DNS-over-HTTPS & Cloudflare Solver:** Built-in DoH (**Cloudflare**, **Quad9**, **Google**, **AdGuard**) and an integrated WebView solver to clear source challenges smoothly.
+
+### Offline Downloads & Local Files
+- **Adaptive Turbo Downloader:** Pick **Balanced**, **Fast**, or **Turbo** download speeds with automatic HTTP 429 rate-limit backoff, `.cbz` archives by default (with a folder toggle), and a collapsed per-title queue with batch Pause / Resume / Cancel / Clear controls.
+- **Smart Pre-Download & Auto-Cleanup:** Automatically pre-download upcoming chapters as you read, optionally delete chapters after finishing, and toggle global **Downloaded Only** offline mode.
+- **External `Komi/` Downloads Folder:** Store downloads in a user-chosen Mihon-compatible folder that survives uninstall, with automatic migration and one-tap **Open folder**.
+- **Zero-Copy Mihon Downloads Linker:** Link your existing `Mihon/downloads` folder read-only (**0 MB copied**) to read offline chapters immediately, with a review sheet to auto-match missing titles or stores.
+- **Local Files & Export:** Import local `.cbz`, `.zip`, and `.pdf` files or multi-chapter folders, and export downloaded chapters as `.cbz` to share or save locally.
+
+### Backups, Sync, Privacy & Polish
+- **Multi-App Backups & Cloud Sync:** Import backups from **Mihon**, **Tachiyomi**, **SY**, **J2K**, **Komikku**, **Yokái**, **Kotatsu**, and **Tachimanga**; export back to Mihon-compatible `.tachibk` or Kotatsu `.bk.zip` anytime; schedule automatic **Local Komi Vault** backups; and sync progress across devices via **WebDAV** (CRDT merge with Android Keystore encryption).
+- **Privacy & Content Controls:** Global **Incognito** mode, per-source **Private** mode (hides titles from Home, History, and Stats), NSFW filtering, and tag blacklisting.
+- **Reading Stats & Wrapped:** Track reading streaks, chapters, and time spent with shareable Wrapped summary cards and reactive Komi mascot moods.
+- **Optional Light Novels:** Opt-in toggle under **More → Settings → Reader** adding LNReader stores, local `.epub` imports, a frosted typography reader (Scroll & Paged modes), tappable highlights & notes, Text Replace Rules, and `.epub` export.
+- **Personalization:** Warm Ink Dark & Warm Paper Light themes, customizable library grid & sorting, full Reduced Motion support, and in-app OTA updates (Stable & optional Beta Experiments).
 
 ## Screenshots
 
