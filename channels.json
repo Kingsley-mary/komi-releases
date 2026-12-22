@@ -1,10 +1,10 @@
 {
   "stable": {
-    "versionCode": 45,
-    "versionName": "1.4.1",
-    "apkUrl": "https://github.com/Kingsley-mary/komi-releases/releases/download/v1.4.1/komi-v1.4.1.apk",
-    "sha256": "7866b65c12da481e19e9cbdb2fcb5fd596daf3fbe10f805983242d4bb1e70122",
-    "changelog": "- More Like This recommendations right below Chapters on Series Details, ranked by author, genre, and format\n- Tappable genre tags in Details opening a dedicated #TAG explorer across your enabled sources (Back returns straight to Details)\n- End-of-final-chapter \"Up Next for You\" recommendations inside the reader when you catch up\n- Adaptive Turbo Downloads (Balanced / Fast / Turbo) with automatic HTTP 429 rate-limit backoff, .cbz default + toggle, and quick settings in Downloads\n- Series Details now shows Author / Artist / Publisher and color-coded Ongoing / Completed / Hiatus status badges\n- Cover-colored reader scrollbar, editorial cloth-bound covers for coverless books, and faster space-aware Discover\n- Renamed \"Repos\" to \"Extension Stores\" across Komi\n- Optional Light Novels mode (off by default \u2014 enable anytime under More \u2192 Settings \u2192 Reader) with LNReader stores, local EPUBs, frosted Komi reader, tappable highlights, Text Replace Rules, and EPUB export",
+    "versionCode": 46,
+    "versionName": "1.4.2",
+    "apkUrl": "https://github.com/Kingsley-mary/komi-releases/releases/download/v1.4.2/komi-v1.4.2.apk",
+    "sha256": "974cbb3806288cf3005813155ab4ebada95f3ff9a248dcfdb56cae1dfc8dabcd",
+    "changelog": "- Blazingly fast cold start with lazy startup engines, Baseline Profiles, SQLite WAL mode, v9 composite indices, and O(1) domain routing\n- Zero-spinner predictive next-chapter prefetch in Paged mode and parallel webtoon page warming\n- Unshakeable Reader: pinned active CBZ & webtoon caches with self-healing recovery, rock-steady vertical scroll anchoring, preserved split chapters (Ch. 45 (1) -> (2) -> (3)), and crisp offline first-page chapter thumbnails\n- Extension Circuit Breaker & 1-tap \"Switch to Source\" mirror failover right inside the reader error screen (preserving reading progress & lists)\n- Pre-OTA automatic .komibk safety checkpoint saved before applying in-app updates\n- Biometric / PIN App Lock (with configurable re-lock grace periods) and Mask in Recent Apps (FLAG_SECURE)\n- Strictly opt-in crash diagnostics (zero telemetry by default) with a transparent Privacy & Diagnostics sheet\n- Cryptographic X.509 signing certificate verification on OTA updates & dual .komibk + portable Mihon .tachibk scheduled auto-backups",
     "prerelease": false
   },
   "beta": {
