@@ -1,10 +1,10 @@
 {
   "stable": {
-    "versionCode": 46,
-    "versionName": "1.4.2",
-    "apkUrl": "https://github.com/Kingsley-mary/komi-releases/releases/download/v1.4.2/komi-v1.4.2.apk",
-    "sha256": "974cbb3806288cf3005813155ab4ebada95f3ff9a248dcfdb56cae1dfc8dabcd",
-    "changelog": "- Blazingly fast cold start with lazy startup engines, Baseline Profiles, SQLite WAL mode, v9 composite indices, and O(1) domain routing\n- Zero-spinner predictive next-chapter prefetch in Paged mode and parallel webtoon page warming\n- Unshakeable Reader: pinned active CBZ & webtoon caches with self-healing recovery, rock-steady vertical scroll anchoring, preserved split chapters (Ch. 45 (1) -> (2) -> (3)), and crisp offline first-page chapter thumbnails\n- Extension Circuit Breaker & 1-tap \"Switch to Source\" mirror failover right inside the reader error screen (preserving reading progress & lists)\n- Pre-OTA automatic .komibk safety checkpoint saved before applying in-app updates\n- Biometric / PIN App Lock (with configurable re-lock grace periods) and Mask in Recent Apps (FLAG_SECURE)\n- Strictly opt-in crash diagnostics (zero telemetry by default) with a transparent Privacy & Diagnostics sheet\n- Cryptographic X.509 signing certificate verification on OTA updates & dual .komibk + portable Mihon .tachibk scheduled auto-backups",
+    "versionCode": 47,
+    "versionName": "1.4.3",
+    "apkUrl": "https://github.com/Kingsley-mary/komi-releases/releases/download/v1.4.3/komi-v1.4.3.apk",
+    "sha256": "42e803ca3d22c1646537ffd1b4de095027e146b5555faf3cd114b05e56d8cd19",
+    "changelog": "- Smarter .komilist imports: shared reading lists now include optional source hints, auto-search your installed sources when needed, and add imported titles directly into your Library and list\n- Complete Vault (.komibk) & WebDAV CRDT sync: now preserves AniList & MyAnimeList tracker links/scores, multi-source bindings, novel highlights/bookmarks/notes, and Text Replace Rules (plus unified Reading Lists in automatic .tachibk backups)\n- Lock-safe Home-Screen Widget: masks book titles whenever App Lock or Mask in Recent Apps is enabled, and excludes Hidden Reading Lists, Private Sources, and hidden NSFW extensions\n- Ultra-low reader memory footprint: eliminated background full-library chapter scans on page turns so 1,000+ title shelves stay effortless\n- Android 15 background download quota guard (graceful pause & 1-tap resume notice) and Turbo host-permit underflow fix\n- Hardened Android backup/device-transfer rules, WebView local-file lockdown, ReDoS regex step budget, and QuickJS SSRF/pool isolation",
     "prerelease": false
   },
   "beta": {
